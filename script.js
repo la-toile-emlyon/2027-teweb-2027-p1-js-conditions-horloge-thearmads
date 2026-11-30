@@ -13,16 +13,21 @@ function changeBackgroundByTime() {
    // De 18 à 24h -> c'est la soir
    // De 0 à 6h -> c'est la nuit   
    // CONDITIONS À ÉCRIRE ICI !!
-   
-//    if () {
-//        body.classList.add('morning');}
-//    } else if () {
-//        body.classList.add('afternoon');
-//    } else if () {
-//        body.classList.add('evening');
-//    } else {
-//        body.classList.add('night');
-//    }
+
+   if (currentHour >= 6 && currentHour < 12)
+       {
+      body.classList.add('morning');
+   }
+   else if (currentHour >= 12 && currentHour < 18)
+       {
+      body.classList.add('afternoon');
+   } 
+   else if (currentHour >= 18 && currentHour < 23) 
+      {
+      body.classList.add('evening');
+   } else {
+      body.classList.add('night');
+   }
 
 }
 
