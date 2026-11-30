@@ -20,28 +20,36 @@ body {
 
 /* Matin (6h - 12h) */
 .morning {
-   background-color: darkkhaki;
+   background-image: url("https://www.publicdomainpictures.net/pictures/90000/velka/morning-fog-sun-rays-2.jpg");
    color: red;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
 }
 
 /* Après-midi (12h - 18h) */
 .afternoon {
-   background-color: darkgoldenrod;
+   background-image: url("https://www.publicdomainpictures.net/pictures/280000/velka/afternoon-sun-over-lake.jpg");
    color: white;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
 }
 
 /* Soir (18h - 21h) */
 .evening {
-   background-color: brown;
+   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOKgU3U0tcfVhuF_lNrA7B97ItlYOAF1RkYuRbWgdtr-cbZzSoT3Uha4Q&s=10");
    color: blueviolet;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
 }
 
 /* Nuit (21h - 6h) */
 .night {
-    background-color: blue;
-    color: deeppink;
-    background-image: url("https://pixnio.com/free-images/2017/11/25/2017-11-25-10-46-15.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+   color: deeppink;
+   background-image: url("https://www.publicdomainpictures.net/pictures/550000/velka/image-1698124813ZVj.jpg");
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
 }
